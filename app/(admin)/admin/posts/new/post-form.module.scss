@@ -1,0 +1,302 @@
+.container {
+  max-width: 1000px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-2xl);
+
+  h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: var(--color-text);
+  }
+}
+
+.loading {
+  text-align: center;
+  padding: var(--spacing-2xl);
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.error {
+  background: #fee;
+  border: 1px solid #fcc;
+  color: #c33;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+}
+
+.card {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-2xl);
+  box-shadow: var(--shadow-sm);
+
+  h2 {
+    margin: 0 0 var(--spacing-xl) 0;
+    font-size: 1.25rem;
+    color: var(--color-primary);
+    border-bottom: 2px solid var(--color-border);
+    padding-bottom: var(--spacing-sm);
+  }
+}
+
+.field {
+  margin-bottom: var(--spacing-lg);
+}
+
+.fieldLabel {
+  display: block;
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text);
+  font-size: 0.9375rem;
+}
+
+.select {
+  width: 100%;
+  padding: var(--spacing-md);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-family: inherit;
+  transition: all 0.2s;
+  background: white;
+
+  &:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(196, 184, 172, 0.2);
+  }
+}
+
+.checkboxGroup {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--spacing-sm);
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background: var(--color-bg-secondary);
+  }
+
+  input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+  }
+
+  span {
+    font-size: 0.9375rem;
+  }
+}
+
+.emptyState {
+  background: var(--color-bg-secondary);
+  border: 2px dashed var(--color-border);
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-md);
+  text-align: center;
+
+  p {
+    margin: 0 0 var(--spacing-md) 0;
+    color: var(--color-text-secondary);
+    font-size: 0.9375rem;
+  }
+}
+
+.link {
+  display: inline-block;
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9375rem;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.helperText {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-top: 0.25rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.imageUpload {
+  margin-top: var(--spacing-sm);
+}
+
+.fileInput {
+  display: none;
+}
+
+.uploadLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: var(--color-bg-secondary);
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: var(--transition-base);
+  font-weight: 500;
+
+  &:hover {
+    background: var(--color-bg-tertiary);
+    border-color: var(--color-accent);
+  }
+}
+
+.uploadIcon {
+  font-size: 1.5rem;
+}
+
+.imagePreview {
+  margin-top: var(--spacing-sm);
+  max-width: 400px;
+}
+
+.previewImage {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+}
+
+.removeImageBtn {
+  margin-top: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: var(--color-error);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-family: inherit;
+  transition: var(--transition-base);
+
+  &:hover {
+    background: var(--red-700);
+  }
+}
+
+// Word (.docx) upload section
+.docxUpload {
+  margin-top: var(--spacing-sm);
+}
+
+.docxActiveBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: #f0fdf4;
+  border: 2px solid #86efac;
+  border-radius: var(--radius-md);
+}
+
+.docxInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  flex-wrap: wrap;
+}
+
+.docxIcon {
+  font-size: 1.25rem;
+}
+
+.docxName {
+  font-weight: 600;
+  color: var(--color-text);
+  font-size: 0.9375rem;
+  word-break: break-all;
+}
+
+.docxBadge {
+  display: inline-block;
+  padding: 0.125rem 0.5rem;
+  background: #16a34a;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 9999px;
+}
+
+.removeDocxBtn {
+  flex-shrink: 0;
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: var(--color-error, #dc2626);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-family: inherit;
+  transition: var(--transition-base);
+  white-space: nowrap;
+
+  &:hover {
+    background: #b91c1c;
+  }
+}
+
+.docxNotice {
+  background: var(--warm-50);
+  border: 1px solid var(--warm-200);
+  color: var(--warm-800);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  margin-bottom: var(--spacing-lg);
+  line-height: 1.5;
+}
+
+// Disabled field overlay when Word file is active
+.disabledField {
+  opacity: 0.55;
+  pointer-events: none;
+  position: relative;
+
+  input,
+  textarea {
+    background: #f1f5f9 !important;
+    cursor: not-allowed;
+  }
+}
+
+.actions {
+  display: flex;
+  gap: var(--spacing-md);
+  padding: var(--spacing-xl);
+  background: white;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  bottom: var(--spacing-lg);
+}
+

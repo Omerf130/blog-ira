@@ -1,0 +1,193 @@
+.container {
+  display: flex;
+  min-height: 100vh;
+  background: var(--color-bg-secondary);
+}
+
+.sidebar {
+  width: 280px;
+  background: var(--gradient-primary);
+  border-left: 1px solid var(--slate-900);
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  right: 0;
+  top: 50px;
+  bottom: 0;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+}
+
+.logo {
+  padding: var(--spacing-xl);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+  h2 {
+    margin: 0 0 var(--spacing-sm) 0;
+    font-size: 1.5rem;
+    color: white;
+  }
+}
+
+.userBadge {
+  font-size: 0.9375rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0;
+}
+
+.role {
+  color: var(--blue-300);
+  font-weight: 600;
+}
+
+.nav {
+  flex: 1;
+  padding: var(--spacing-lg) 0;
+}
+
+.navLink {
+  display: block;
+  padding: var(--spacing-md) var(--spacing-xl);
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  font-size: 1.0625rem;
+  transition: var(--transition-base);
+  border-right: 3px solid transparent;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-right-color: var(--blue-400);
+  }
+
+  &:global(.active) {
+    background: var(--color-accent);
+    color: white;
+    font-weight: 600;
+    border-right-color: var(--blue-300);
+  }
+}
+
+.sidebarFooter {
+  padding: var(--spacing-lg);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logoutBtn {
+  width: 100%;
+  padding: var(--spacing-md);
+  background: rgba(239, 68, 68, 0.2);
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-base);
+
+  &:hover {
+    background: var(--color-error);
+    border-color: var(--red-700);
+    transform: translateY(-1px);
+  }
+}
+
+.main {
+  flex: 1;
+  margin-right: 280px;
+  padding: var(--spacing-2xl);
+  max-width: 1400px;
+}
+
+// === Mobile: hamburger, overlay, close button (hidden on desktop) ===
+
+.hamburger {
+  display: none;
+}
+
+.overlay {
+  display: none;
+}
+
+.closeBtn {
+  display: none;
+}
+
+// Responsive
+@media (max-width: 768px) {
+  // Hamburger button — fixed top-right
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    position: fixed;
+    top: 58px;
+    right: 12px;
+    z-index: 1100;
+    background: var(--gradient-primary);
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+
+    span {
+      display: block;
+      width: 22px;
+      height: 2.5px;
+      background: white;
+      border-radius: 2px;
+    }
+  }
+
+  // Dark overlay behind sidebar
+  .overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1199;
+  }
+
+  // Close button inside sidebar
+  .closeBtn {
+    display: block;
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.25rem;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+
+    &:hover {
+      color: white;
+      background: rgba(255, 255, 255, 0.1);
+    }
+  }
+
+  // Sidebar: off-screen by default, slides in when .sidebarOpen
+  .sidebar {
+    width: 280px;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    z-index: 1200;
+  }
+
+  .sidebarOpen {
+    transform: translateX(0);
+  }
+
+  .main {
+    margin-right: 0;
+    padding: var(--spacing-md);
+  }
+}
+
