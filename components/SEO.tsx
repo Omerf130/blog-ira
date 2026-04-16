@@ -23,7 +23,7 @@ export function generateMetadata({
   author,
   keywords = [],
 }: SEOProps): Metadata {
-  const siteName = 'משרד עורכי דין אשכנזי - בלוג משפטי';
+  const siteName = 'נזיקי - בלוג משפטי';
   const fullTitle = `${title} | ${siteName}`;
   
   const metadata: Metadata = {

@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
     };
   }
 
-  const title = `${category.name} | משרד עורכי דין אשכנזי`;
+  const title = `${category.name} | נזיקי`;
   const description = category.description || `מאמרים בנושא ${category.name} - טיפים משפטיים, ייעוץ מקצועי ומידע משפטי`;
 
   return {
@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
       title,
       description,
       type: 'website',
-      siteName: 'משרד עורכי דין אשכנזי',
+      siteName: 'נזיקי',
     },
     twitter: {
       card: 'summary_large_image',

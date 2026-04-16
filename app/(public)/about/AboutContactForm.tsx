@@ -152,9 +152,9 @@ export default function AboutContactForm() {
                 onChange={(e) => setFormData({ ...formData, role: e.target.value })}
               >
                 <option value="">-- בחר --</option>
-                <option value="דייר/ת">דייר/ת</option>
-                <option value="ועד בית / נציגות">ועד בית / נציגות</option>
-                <option value="קבלן/יזם">קבלן/יזם</option>
+                <option value="נדייר/ת">פוגע</option>
+                <option value="ועד בית / נציגות">נפגע</option>
+                {/* <option value="קבלן/יזם">קבלן/יזם</option> */}
                 <option value="אחר">אחר</option>
               </select>
               {errors.role && <span className={styles.fieldError}>{errors.role}</span>}
@@ -168,10 +168,11 @@ export default function AboutContactForm() {
                 onChange={(e) => setFormData({ ...formData, topic: e.target.value })}
               >
                 <option value="">-- בחר --</option>
-                <option value="יישוב סכסוכי שכנים">יישוב סכסוכי שכנים</option>
-                <option value="ליקויי בנייה">ליקויי בנייה</option>
-                <option value="שירותים לוועדי בתים ונציגויות">שירותים לוועדי בתים ונציגויות</option>
-                <option value="רישום בית משותף והסדרת זכויות">רישום בית משותף והסדרת זכויות</option>
+                <option value="יישוב סכסוכי שכנים">תאונה</option>
+                <option value="ליקויי בנייה">נכות</option>
+                <option value="שירותים לוועדי בתים ונציגויות">רשלנות רפואית</option>
+                <option value="רישום בית משותף והסדרת זכויות">פוסט טראומה</option>
+                <option value="רישום בית משותף והסדרת זכויות">אחר</option>
               </select>
               {errors.topic && <span className={styles.fieldError}>{errors.topic}</span>}
             </div>

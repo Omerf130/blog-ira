@@ -7,8 +7,8 @@ import { AuthProvider } from '@/contexts/AuthContext';
 import '@/styles/globals.scss';
 
 export const metadata: Metadata = {
-  title: 'משרד עורכי דין אשכנזי - בלוג משפטי',
-  description: 'בלוג משפטי המתמחה במקרקעין ודיני בניין',
+  title: 'נזיקי - בלוג משפטי בנושא נזיקין',
+  description: 'בלוג משפטי המתמחה בנזיקין וביטוח',
 };
 
 export default function RootLayout({

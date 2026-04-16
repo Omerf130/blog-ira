@@ -26,11 +26,11 @@ export async function generateMetadata({ params }: LawyerPageProps): Promise<Met
     };
   }
 
-  const title = `${lawyer.name} - ${lawyer.title} | משרד עורכי דין אשכנזי`;
+  const title = `${lawyer.name} - ${lawyer.title} | נזיקי`;
   const lawyerData = lawyer as any;
   const description = lawyerData.bio 
     ? `${lawyerData.bio.substring(0, 160)}...` 
-    : `${lawyerData.name}, ${lawyerData.title} במשרד עורכי דין אשכנזי. ${lawyerData.specialties?.join(', ') || 'ייעוץ משפטי מקצועי'}`;
+    : `${lawyerData.name}, ${lawyerData.title} בנזיקי. ${lawyerData.specialties?.join(', ') || 'ייעוץ משפטי מקצועי'}`;
 
   return {
     title,
@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: LawyerPageProps): Promise<Met
       title,
       description,
       type: 'profile',
-      siteName: 'משרד עורכי דין אשכנזי',
+      siteName: 'נזיקי',
       ...(lawyerData.photoUrl && {
         images: [
           {

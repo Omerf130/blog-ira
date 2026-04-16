@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: PostPageProps): Promise<Metad
     };
   }
 
-  const siteName = 'משרד עורכי דין אשכנזי';
+  const siteName = 'נזיקי';
   const postData = post as any;
   const title = `${postData.title} | ${siteName}`;
   const author = postData.authorLawyerId?.name || siteName;
@@ -235,13 +235,13 @@ export default async function PostPage({ params }: PostPageProps) {
             description: post.summary,
             author: {
               '@type': 'Person',
-              name: post.authorLawyerId?.name || 'משרד עורכי דין אשכנזי',
+              name: post.authorLawyerId?.name || 'נזיקי',
             },
             datePublished: post.publishedAt?.toISOString(),
             dateModified: post.updatedAt?.toISOString(),
             publisher: {
               '@type': 'Organization',
-              name: 'משרד עורכי דין אשכנזי',
+              name: 'נזיקי',
               logo: {
                 '@type': 'ImageObject',
                 url: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://ashkenazi-law.com'}/assets/logo.jpeg`,

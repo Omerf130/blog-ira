@@ -201,13 +201,13 @@ export default function AskLawyerPage() {
                   onChange={(e) => updateField('topic', e.target.value)}
                 >
                   <option value="">-- בחר נושא --</option>
-                  <option value="דיני מקרקעין">דיני מקרקעין</option>
-                  <option value="ליקויי בנייה">ליקויי בנייה</option>
-                  <option value="דיני שכנים">דיני שכנים</option>
-                  <option value="נדל&quot;ן">נדל"ן</option>
-                  <option value="רכוש משותף">רכוש משותף</option>
-                  <option value="פגמים נסתרים">פגמים נסתרים</option>
-                  <option value="קבלנים">קבלנים</option>
+                  <option value="דיני מקרקעין">דיני נזיקין</option>
+                  <option value="ליקויי בנייה">תאונת דרכים</option>
+                  <option value="דיני שכנים">נכות</option>
+                  <option value="נדל&quot;ן">משרד הביטחון</option>
+                  {/* <option value="רכוש משותף">רכוש משותף</option> */}
+                  {/* <option value="פגמים נסתרים">פגמים נסתרים</option> */}
+                  {/* <option value="קבלנים">קבלנים</option> */}
                   <option value="אחר">אחר</option>
                 </select>
                 {errors.topic && <span className={styles.fieldError}>{errors.topic}</span>}
@@ -243,11 +243,11 @@ export default function AskLawyerPage() {
             <h3>📞 יצירת קשר ישיר</h3>
             <div className={styles.contactItem}>
               <strong>טלפון:</strong>
-              <a href="tel:050-123-4567">050-123-4567</a>
+              <a href="tel:054-900-1774">054-900-1774</a>
             </div>
             <div className={styles.contactItem}>
               <strong>אימייל:</strong>
-              <a href="mailto:info@keshet-law.co.il">info@keshet-law.co.il</a>
+              <a href="mailto:azvika@gmail.com">azvika@gmail.com</a>
             </div>
             <div className={styles.contactItem}>
               <strong>שעות פעילות:</strong>
